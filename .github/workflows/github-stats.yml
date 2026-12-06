@@ -26,6 +26,6 @@ jobs:
           USERNAME: ${{ github.repository_owner }}
           BRANCH_NAME: main
           TIME_ZONE: Asia/Kolkata
-          THEME: tokyonight
+          THEME: github_dark
           ANIMATION: stagger
           EXCLUDE: HTML,CSS
