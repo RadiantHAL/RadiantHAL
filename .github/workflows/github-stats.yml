@@ -7,7 +7,7 @@ on:
   push:
     branches: [main]
     paths-ignore:
-      - "generated/**"
+      - "profile-summary-card-output/**"
 
 permissions:
   contents: write
@@ -15,11 +15,16 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
+    name: Generate profile summary cards
     steps:
-      - name: Generate GitHub stats SVGs
-        uses: jstrieb/github-stats@master
+      - uses: actions/checkout@v4
+
+      - uses: vn7n24fzkq/github-profile-summary-cards@v0.13.0
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          GITHUB_ACTOR: ${{ github.repository_owner }}
-          EXCLUDED_LANGS: HTML,CSS
-          EXCLUDE_FORKED_REPOS: "true"
+        with:
+          USERNAME: ${{ github.repository_owner }}
+          BRANCH_NAME: main
+          TIME_ZONE: Asia/Kolkata
+          THEME: tokyonight
+          EXCLUDE: HTML,CSS

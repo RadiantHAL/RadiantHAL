@@ -138,13 +138,23 @@ End-to-end encrypted team chat that lives next to your code, built for the termi
 
 <div align="center">
 
+<img src="profile-summary-card-output/tokyonight/0-profile-details.svg" alt="GitHub Profile Details" width="100%" />
+
 <table>
 <tr>
 <td width="50%" align="center">
-  <img src="generated/overview.svg" alt="GitHub Overview" width="100%" />
+  <img src="profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub Stats" width="100%" />
 </td>
 <td width="50%" align="center">
-  <img src="generated/languages.svg" alt="Top Languages" width="100%" />
+  <img src="profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Top Languages" width="100%" />
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+  <img src="profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Repos per Language" width="100%" />
+</td>
+<td width="50%" align="center">
+  <img src="profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Productive Time" width="100%" />
 </td>
 </tr>
 </table>
