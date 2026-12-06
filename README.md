@@ -33,10 +33,10 @@
 
 **B.Tech student** focused on **full-stack development** and **DevOps** — building reliable applications and the pipelines that ship them.
 
-- 🎓 Full-stack development student at **Kalvium**
-- 🌐 Building with **Next.js**, **React**, **TypeScript**, and **Node.js**
-- ⚙️ Automating **CI/CD**, containers, and cloud deployments
-- 🛡️ Interested in **backend engineering**, authentication, and system design
+- **Education** — Full-stack development student at **Kalvium**
+- **Core Stack** — Building with **Next.js**, **React**, **TypeScript**, and **Node.js**
+- **DevOps** — Automating **CI/CD**, containers, and cloud deployments
+- **Interests** — Backend engineering, authentication, and system design
 
 </td>
 <td width="42%" valign="top">
@@ -73,7 +73,12 @@ class Aaradhya:
 <tr>
 <td width="50%" valign="top">
 
-### 💬 [TermChat](https://github.com/rampandey8076/cli-manager)
+### [TermChat](https://github.com/rampandey8076/cli-manager)
+
+<p>
+  <img src="https://img.shields.io/github/last-commit/rampandey8076/cli-manager?style=flat-square&label=Updated&labelColor=0f172a&color=2563eb" alt="Last commit" />
+  <img src="https://img.shields.io/github/stars/rampandey8076/cli-manager?style=flat-square&label=Stars&labelColor=0f172a&color=1e293b" alt="Stars" />
+</p>
 
 End-to-end encrypted team chat that lives next to your code, built for the terminal.
 
@@ -91,7 +96,12 @@ End-to-end encrypted team chat that lives next to your code, built for the termi
 </td>
 <td width="50%" valign="top">
 
-### ✅ [Todo App](https://github.com/RadiantHAL/todo-app)
+### [Todo App](https://github.com/RadiantHAL/todo-app)
+
+<p>
+  <img src="https://img.shields.io/github/last-commit/RadiantHAL/todo-app?style=flat-square&label=Updated&labelColor=0f172a&color=2563eb" alt="Last commit" />
+  <img src="https://img.shields.io/github/stars/RadiantHAL/todo-app?style=flat-square&label=Stars&labelColor=0f172a&color=1e293b" alt="Stars" />
+</p>
 
 *Solo project · In progress.* Full-stack todo app with a secure authentication system.
 
@@ -179,9 +189,9 @@ End-to-end encrypted team chat that lives next to your code, built for the termi
 
 Open to collaborating on interesting projects and learning from the developer community.
 
-- 📫 [aaradhyabora80@gmail.com](mailto:aaradhyabora80@gmail.com)
-- 💼 [LinkedIn](https://www.linkedin.com/in/aaradhya-bora-499402383/)
-- 🐙 [@RadiantHAL](https://github.com/RadiantHAL)
+- **Email** — [aaradhyabora80@gmail.com](mailto:aaradhyabora80@gmail.com)
+- **LinkedIn** — [Aaradhya Bora](https://www.linkedin.com/in/aaradhya-bora-499402383/)
+- **GitHub** — [@RadiantHAL](https://github.com/RadiantHAL)
 
 <div align="center">
 
