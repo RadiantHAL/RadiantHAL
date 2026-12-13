@@ -96,25 +96,25 @@ End-to-end encrypted team chat that lives next to your code, built for the termi
 </td>
 <td width="50%" valign="top">
 
-### [Todo App](https://github.com/RadiantHAL/todo-app)
+### [Todo App](https://github.com/RadiantHAL/todo-app) · [Live](https://todo-app-6lhy.onrender.com)
 
 <p>
   <img src="https://img.shields.io/github/last-commit/RadiantHAL/todo-app?style=flat-square&label=Updated&labelColor=0d1117&color=1f6feb" alt="Last commit" />
   <img src="https://img.shields.io/github/stars/RadiantHAL/todo-app?style=flat-square&label=Stars&labelColor=0d1117&color=f0883e" alt="Stars" />
 </p>
 
-*Solo project · In progress.* Full-stack todo app with a secure authentication system.
+*Solo project · Deployed on Render.* Full-stack todo workspace with Auth.js, Redis OTP recovery, and customizable block-textual themes.
 
-- JWT login, logout, and token refresh
-- Token blacklist and protected routes
-- Redux Toolkit auth state management
-- Drizzle ORM with libSQL and Zod validation
+- Auth.js v5 (Credentials + Google OAuth) & Redis/Resend Email OTP reset
+- Lists & Todos CRUD, drag-and-drop, filters, tags, and JSON/CSV backup
+- Interactive Color Wheel & Light/Dark notebook theme saved in browser
+- Drizzle ORM (Turso/SQLite), Redux Toolkit, Zod, and Vitest suite
 
 <br/>
 
-<img src="https://skillicons.dev/icons?i=nextjs,ts,react,tailwind,sqlite&theme=dark" alt="Next.js stack" />
+<img src="https://skillicons.dev/icons?i=nextjs,ts,react,tailwind,redis,sqlite&theme=dark" alt="Next.js stack" />
 
-`Next.js 16` `React 19` `TypeScript` `Drizzle`
+`Next.js 16` `Auth.js v5` `Redis` `Drizzle` `Render`
 
 </td>
 </tr>
